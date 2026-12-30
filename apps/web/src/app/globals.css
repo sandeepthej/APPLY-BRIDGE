@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --brand-navy: #0B1F3A;
+  --brand-navy-hover: #142E52;
+  --bg-page: #FFFFFF;
+  --bg-surface: #F6F8FB;
+  --border-subtle: #E5E9F0;
+  --text-primary: #111827;
+  --text-secondary: #6B7280;
+
+  /* Status tokens (always paired with text labels, never color alone) */
+  --status-verified: #15803D;
+  --status-verified-bg: #DCFCE7;
+  --status-pending: #C2410C;
+  --status-pending-bg: #FFEDD5;
+  --status-failed: #B91C1C;
+  --status-failed-bg: #FEE2E2;
+  --status-progress: #1D4ED8;
+  --status-progress-bg: #DBEAFE;
+
+  /* Purple reserved strictly for AI features */
+  --ai-accent: #6D28D9;
+  --ai-accent-bg: #F3E8FF;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
